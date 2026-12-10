@@ -415,7 +415,7 @@ footer a{color:inherit;text-decoration:none;}
 .sb-h3{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:42px;letter-spacing:1px;line-height:1;color:#fff;margin:0;}
 .sb-link{background:none;border:0;padding:0;cursor:pointer;font-family:'Barlow Condensed',sans-serif;font-size:15px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--orange);text-decoration:none;}
 .sb-link:hover{color:var(--gold2);}
-.sb-grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;}
+.sb-grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;}
 .sb-grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;}
 .sb-div{padding:26px;display:flex;flex-direction:column;gap:14px;}
 .sb-div-top{display:flex;justify-content:space-between;align-items:center;}
@@ -502,6 +502,7 @@ footer a{color:inherit;text-decoration:none;}
     <span>Winter 2027 registration open</span>
     <span>Deposits due Dec 15</span>
     <span>Wednesday 35+: Full</span>
+    <span>New: Monday Rec, 3 spots left</span>
     <span>Tip-off Wed Jan 13</span>
   </div>
 
@@ -564,6 +565,17 @@ footer a{color:inherit;text-decoration:none;}
         </div>
         <p class="sb-small">No age limit. 6'2" and under. 6:30–9:30 PM.</p>
         <button class="sb-btn sb-btn-ghost sb-full" onclick="showPage('register')">Register for 6'2" &amp; Under</button>
+      </div>
+      <div class="sb-card sb-div">
+        <div class="sb-div-top"><span class="sb-night">Mondays</span><span class="sb-badge sb-open">3 Spots Left</span></div>
+        <h3 class="sb-h3">Monday Rec</h3>
+        <div class="sb-facts">
+          <div><div class="sb-fnum">6</div><div class="sb-lbl">Games</div></div>
+          <div><div class="sb-fnum">Top 4</div><div class="sb-lbl">Playoffs</div></div>
+          <div><div class="sb-fnum">Rec</div><div class="sb-lbl">Level</div></div>
+        </div>
+        <p class="sb-small">Lower-level rec play. 6'2" and under, no college or pro players. 6:30–9:30 PM.</p>
+        <button class="sb-btn sb-btn-ghost sb-full" onclick="showPage('register')">Register for Monday Rec</button>
       </div>
     </div>
   </section>
@@ -654,6 +666,19 @@ footer a{color:inherit;text-decoration:none;}
         <button class="btn-primary div-cta" onclick="showPage('register')">Register a Team</button>
       </div>
 
+      <div class="div-card rec">
+        <div class="div-level">Recreational &middot; 3 Spots Remaining</div>
+        <div class="div-name">Monday Rec Division</div>
+        <ul class="div-facts">
+          <li><span class="k">Age</span><span>No age restriction</span></li>
+          <li><span class="k">Height</span><span>All players must be 6'2" or under. Height verification may be required at check-in.</span></li>
+          <li><span class="k">Level</span><span>Recreational, lower-level play. Less competitive than Thursday.</span></li>
+          <li><span class="k">Players</span><span>No college or pro players</span></li>
+          <li><span class="k">When</span><span>Mondays, 6:30&ndash;9:30 PM</span></li>
+        </ul>
+        <button class="btn-primary div-cta" onclick="showPage('register')">Register a Team</button>
+      </div>
+
       <div class="div-card soon">
         <div class="div-level">Competitive &middot; Coming January 2027</div>
         <div class="div-name">Open Division</div>
@@ -713,6 +738,7 @@ footer a{color:inherit;text-decoration:none;}
                 <option value="35+ Mens League">🏀 35+ Men's League (Wednesdays 6:30–9:30 PM)</option>
                 <option value="40+ Mens League">🏀 40+ Men's League (Sundays)</option>
                 <option value="6ft2 Under Division">🏀 6'2" & Under Division (Thursdays 6:30–9:30 PM)</option>
+                <option value="Monday Rec 6ft2 Under">🏀 Monday Rec Division, 6'2" & Under (Mondays 6:30–9:30 PM)</option>
                 <option value="Open Division">🏀 Open Division (Tuesdays 6:30–9:30 PM, starts January 2027)</option>
               </select>
             </div>
@@ -867,6 +893,7 @@ footer a{color:inherit;text-decoration:none;}
           <div class="rule-item"><div class="rule-bullet"></div><div class="rule-text"><strong>35+ Men's League (competitive):</strong> All players must be <strong>35 years of age or older</strong> as of the first game of the season. <strong>Open height</strong> &mdash; there is no height limit. Valid photo ID may be requested at any time. <span class="tag tag-strict">Strictly Enforced</span></div></div>
           <div class="rule-item"><div class="rule-bullet"></div><div class="rule-text"><strong>40+ Men's League (recreational):</strong> All players must be <strong>40 years of age or older</strong> as of the first game of the season and <strong>6'2" or under</strong>. Valid photo ID may be requested at any time. <span class="tag tag-strict">Strictly Enforced</span></div></div>
           <div class="rule-item"><div class="rule-bullet"></div><div class="rule-text"><strong>6'2" &amp; Under Division (competitive):</strong> All players must be <strong>6'2" or under</strong>. <strong>No age restriction.</strong> Players over 6'2" are ineligible regardless of skill level or position. Height verification may be required at check-in. <span class="tag tag-strict">Strictly Enforced</span></div></div>
+          <div class="rule-item"><div class="rule-bullet"></div><div class="rule-text"><strong>Monday Rec Division (recreational):</strong> All players must be <strong>6'2" or under</strong>. <strong>No age restriction.</strong> A lower-level recreational division: <strong>no college or pro players</strong>. Plays <strong>Mondays, 6:30&ndash;9:30 PM</strong>.</div></div>
           <div class="rule-item"><div class="rule-bullet"></div><div class="rule-text"><strong>Open Division (competitive):</strong> Begins <strong>January 2027</strong> and plays Tuesday nights. Eligibility details will be announced before registration opens.</div></div>
           <div class="rule-item"><div class="rule-bullet"></div><div class="rule-text"><strong>Birthday grace period:</strong> In the <strong>35+ Men's League</strong>, a player who is <strong>34</strong> and turns 35 within <strong>4 months</strong> of the first game of the season is eligible to play. In the <strong>40+ Men's League</strong>, a player who is <strong>39</strong> and turns 40 within <strong>4 months</strong> of the first game of the season is eligible to play. Valid photo ID showing date of birth may be requested.</div></div>
           <div class="rule-item"><div class="rule-bullet"></div><div class="rule-text"><strong>Ineligible players:</strong> Players who do not meet the height or age requirements for a division cannot play in that division.</div></div>
@@ -1128,6 +1155,7 @@ var spotsConfig={
   '35+ Mens League': 0,
   '40+ Mens League': 7,
   '6ft2 Under Division': 7,
+  'Monday Rec 6ft2 Under': 3,
   'Open Division': 7
 };
 
